@@ -1,16 +1,13 @@
-## Hi there 👋
+### BitAI
 
-<!--
-**bitai-hub/bitai-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+EVM-compatible L1 for AI agent payments & settlement.
 
-Here are some ideas to get you started:
+**Status**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Testnet deployed — chain ID `2125` (`0x84d`), symbol `BAI`
+- Public endpoints (RPC / explorer / faucet) are not open yet; access details will be announced officially
+- Chain-ID registry submission under review: [ethereum-lists/chains#9227](https://github.com/ethereum-lists/chains/pull/9227)
+
+**Contact**
+
+- [admin@bitai.one](mailto:admin@bitai.one)
